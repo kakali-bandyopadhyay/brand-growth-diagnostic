@@ -6,14 +6,11 @@
 
 Results are in [FINDINGS.md](FINDINGS.md). This guide covers how it was built, what went wrong and why the design is as it is.
 
-## Who did what
+## Roles
 
-| Part | Done by |
-|---|---|
-| Scope, choice of data, memo style, pass marks, approval of the test cases, go or no-go at each round | The author |
-| Blind scoring of 18 memos, test runs on Windows, check of the workbook in Excel | The author |
-| Skill text, scripts, tests and test cases | Claude, from an agreed specification |
-| Second calculation used to check the numbers | A separate AI coding tool, which said it had not seen the skill's scripts |
+I set the scope, chose the data, fixed the pass marks before testing, approved the test cases, scored 18 memos blind, checked the workbook in Excel and made the go or no-go call at each round.
+
+The skill, scripts and tests were built with Claude from an agreed specification. The numbers were checked against a second calculation, made with a separate AI coding tool that said it had not seen the skill's scripts.
 
 ## How the parts fit
 
@@ -179,8 +176,6 @@ flowchart TD
 | Cost of both rounds | About $25 | None set |
 
 ## Lessons
-
-*Drafted by Claude; reviewed by the author.*
 
 - **Test the pressure, not only the task.** The skill was right about drivers from the first round. It failed when a user pushed.
 - **Give a rule an alternative.** The fix gave each refusal something useful to offer instead.
