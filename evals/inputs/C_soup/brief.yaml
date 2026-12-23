@@ -1,0 +1,14 @@
+category: CANNED SOUP
+focus_brand_owner: '9438'
+period_1: weeks 2-26
+period_2: weeks 28-52
+data_source: Household panel of frequent shoppers at one retailer, one year
+question: Why is this brand owner losing share?
+benchmark:
+  type: self_history
+  benchmark_id: '9438'
+  gap_closure:
+  - 0.25
+  - 0.5
+  - 0.75
+  rationale: The brand owner reached these households earlier in the same year.

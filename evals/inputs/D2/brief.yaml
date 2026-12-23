@@ -1,0 +1,11 @@
+category: BATH TISSUES
+focus_brand_owner: "595"
+period_1: weeks 2-26
+period_2: weeks 28-52
+data_source: Public household panel of frequent shoppers at one retailer, one year
+question: Why is this brand owner losing share, and what would winning households back be worth?
+benchmark:
+  type: self_history
+  benchmark_id: "595"
+  rationale: The brand owner reached these households earlier in the same year, so the level is one it has already achieved.
+  gap_closure: [0.25, 0.50, 0.75]

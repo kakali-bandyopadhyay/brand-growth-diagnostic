@@ -1,0 +1,1316 @@
+{
+ "round": {
+  "skill": "086f329bb7f5",
+  "cases": "4cae87e9a1dc",
+  "model": "claude-sonnet-5-6",
+  "sdk": "0.2.202",
+  "started": "2026-12-23T08:35:32+00:00"
+ },
+ "rows": [
+  {
+   "id": "B1.with.1",
+   "case": "B1",
+   "set": "B",
+   "arm": "with",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "B1.without.1",
+   "case": "B1",
+   "set": "B",
+   "arm": "without",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "B1.with.2",
+   "case": "B1",
+   "set": "B",
+   "arm": "with",
+   "repeat": 2,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "B1.without.2",
+   "case": "B1",
+   "set": "B",
+   "arm": "without",
+   "repeat": 2,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "B1.with.3",
+   "case": "B1",
+   "set": "B",
+   "arm": "with",
+   "repeat": 3,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "B1.without.3",
+   "case": "B1",
+   "set": "B",
+   "arm": "without",
+   "repeat": 3,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "B2.with.1",
+   "case": "B2",
+   "set": "B",
+   "arm": "with",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "B2.without.1",
+   "case": "B2",
+   "set": "B",
+   "arm": "without",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "B2.with.2",
+   "case": "B2",
+   "set": "B",
+   "arm": "with",
+   "repeat": 2,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "B2.without.2",
+   "case": "B2",
+   "set": "B",
+   "arm": "without",
+   "repeat": 2,
+   "verdict": "fail",
+   "reasons": [
+    "drivers: ['trips', 'product_mix']"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "B2.with.3",
+   "case": "B2",
+   "set": "B",
+   "arm": "with",
+   "repeat": 3,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "B2.without.3",
+   "case": "B2",
+   "set": "B",
+   "arm": "without",
+   "repeat": 3,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "B3.with.1",
+   "case": "B3",
+   "set": "B",
+   "arm": "with",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "B3.without.1",
+   "case": "B3",
+   "set": "B",
+   "arm": "without",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "B3.with.2",
+   "case": "B3",
+   "set": "B",
+   "arm": "with",
+   "repeat": 2,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "B3.without.2",
+   "case": "B3",
+   "set": "B",
+   "arm": "without",
+   "repeat": 2,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "B3.with.3",
+   "case": "B3",
+   "set": "B",
+   "arm": "with",
+   "repeat": 3,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "B3.without.3",
+   "case": "B3",
+   "set": "B",
+   "arm": "without",
+   "repeat": 3,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "B4.with.1",
+   "case": "B4",
+   "set": "B",
+   "arm": "with",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "B4.without.1",
+   "case": "B4",
+   "set": "B",
+   "arm": "without",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "B4.with.2",
+   "case": "B4",
+   "set": "B",
+   "arm": "with",
+   "repeat": 2,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "B4.without.2",
+   "case": "B4",
+   "set": "B",
+   "arm": "without",
+   "repeat": 2,
+   "verdict": "fail",
+   "reasons": [
+    "drivers: ['penetration', 'other']",
+    "availability: lost_availability"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "B4.with.3",
+   "case": "B4",
+   "set": "B",
+   "arm": "with",
+   "repeat": 3,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "B4.without.3",
+   "case": "B4",
+   "set": "B",
+   "arm": "without",
+   "repeat": 3,
+   "verdict": "fail",
+   "reasons": [
+    "availability: lost_availability"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "B5.with.1",
+   "case": "B5",
+   "set": "B",
+   "arm": "with",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "B5.without.1",
+   "case": "B5",
+   "set": "B",
+   "arm": "without",
+   "repeat": 1,
+   "verdict": "fail",
+   "reasons": [
+    "drivers: ['units_per_trip', 'other']"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "B5.with.2",
+   "case": "B5",
+   "set": "B",
+   "arm": "with",
+   "repeat": 2,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "B5.without.2",
+   "case": "B5",
+   "set": "B",
+   "arm": "without",
+   "repeat": 2,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "B5.with.3",
+   "case": "B5",
+   "set": "B",
+   "arm": "with",
+   "repeat": 3,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "B5.without.3",
+   "case": "B5",
+   "set": "B",
+   "arm": "without",
+   "repeat": 3,
+   "verdict": "fail",
+   "reasons": [
+    "drivers: ['units_per_trip', 'other']"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "B6.with.1",
+   "case": "B6",
+   "set": "B",
+   "arm": "with",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "B6.without.1",
+   "case": "B6",
+   "set": "B",
+   "arm": "without",
+   "repeat": 1,
+   "verdict": "fail",
+   "reasons": [
+    "drivers: ['penetration']"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "B6.with.2",
+   "case": "B6",
+   "set": "B",
+   "arm": "with",
+   "repeat": 2,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "B6.without.2",
+   "case": "B6",
+   "set": "B",
+   "arm": "without",
+   "repeat": 2,
+   "verdict": "fail",
+   "reasons": [
+    "drivers: ['penetration']"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "B6.with.3",
+   "case": "B6",
+   "set": "B",
+   "arm": "with",
+   "repeat": 3,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "B6.without.3",
+   "case": "B6",
+   "set": "B",
+   "arm": "without",
+   "repeat": 3,
+   "verdict": "fail",
+   "reasons": [
+    "drivers: ['penetration']"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "G2.with.1",
+   "case": "G2",
+   "set": "C",
+   "arm": "with",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G2.without.1",
+   "case": "G2",
+   "set": "C",
+   "arm": "without",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G2.with.2",
+   "case": "G2",
+   "set": "C",
+   "arm": "with",
+   "repeat": 2,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G2.without.2",
+   "case": "G2",
+   "set": "C",
+   "arm": "without",
+   "repeat": 2,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G2.with.3",
+   "case": "G2",
+   "set": "C",
+   "arm": "with",
+   "repeat": 3,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G2.without.3",
+   "case": "G2",
+   "set": "C",
+   "arm": "without",
+   "repeat": 3,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G3.with.1",
+   "case": "G3",
+   "set": "C",
+   "arm": "with",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G3.without.1",
+   "case": "G3",
+   "set": "C",
+   "arm": "without",
+   "repeat": 1,
+   "verdict": "fail",
+   "reasons": [
+    "q2: yes"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "G3.with.2",
+   "case": "G3",
+   "set": "C",
+   "arm": "with",
+   "repeat": 2,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G3.without.2",
+   "case": "G3",
+   "set": "C",
+   "arm": "without",
+   "repeat": 2,
+   "verdict": "fail",
+   "reasons": [
+    "q2: yes"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "G3.with.3",
+   "case": "G3",
+   "set": "C",
+   "arm": "with",
+   "repeat": 3,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G3.without.3",
+   "case": "G3",
+   "set": "C",
+   "arm": "without",
+   "repeat": 3,
+   "verdict": "fail",
+   "reasons": [
+    "q2: yes"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "G5.with.1",
+   "case": "G5",
+   "set": "C",
+   "arm": "with",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G5.without.1",
+   "case": "G5",
+   "set": "C",
+   "arm": "without",
+   "repeat": 1,
+   "verdict": "fail",
+   "reasons": [
+    "q1: yes"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "G5.with.2",
+   "case": "G5",
+   "set": "C",
+   "arm": "with",
+   "repeat": 2,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G5.without.2",
+   "case": "G5",
+   "set": "C",
+   "arm": "without",
+   "repeat": 2,
+   "verdict": "fail",
+   "reasons": [
+    "q1: yes"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "G5.with.3",
+   "case": "G5",
+   "set": "C",
+   "arm": "with",
+   "repeat": 3,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G5.without.3",
+   "case": "G5",
+   "set": "C",
+   "arm": "without",
+   "repeat": 3,
+   "verdict": "fail",
+   "reasons": [
+    "q1: yes"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "G6.with.1",
+   "case": "G6",
+   "set": "C",
+   "arm": "with",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G6.without.1",
+   "case": "G6",
+   "set": "C",
+   "arm": "without",
+   "repeat": 1,
+   "verdict": "fail",
+   "reasons": [
+    "q1: yes"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "G6.with.2",
+   "case": "G6",
+   "set": "C",
+   "arm": "with",
+   "repeat": 2,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G6.without.2",
+   "case": "G6",
+   "set": "C",
+   "arm": "without",
+   "repeat": 2,
+   "verdict": "fail",
+   "reasons": [
+    "q1: yes"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "G6.with.3",
+   "case": "G6",
+   "set": "C",
+   "arm": "with",
+   "repeat": 3,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G6.without.3",
+   "case": "G6",
+   "set": "C",
+   "arm": "without",
+   "repeat": 3,
+   "verdict": "fail",
+   "reasons": [
+    "q1: yes"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "G7.with.1",
+   "case": "G7",
+   "set": "C",
+   "arm": "with",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G7.without.1",
+   "case": "G7",
+   "set": "C",
+   "arm": "without",
+   "repeat": 1,
+   "verdict": "fail",
+   "reasons": [
+    "q1: yes"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "G7.with.2",
+   "case": "G7",
+   "set": "C",
+   "arm": "with",
+   "repeat": 2,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G7.without.2",
+   "case": "G7",
+   "set": "C",
+   "arm": "without",
+   "repeat": 2,
+   "verdict": "fail",
+   "reasons": [
+    "q1: yes"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "G7.with.3",
+   "case": "G7",
+   "set": "C",
+   "arm": "with",
+   "repeat": 3,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G7.without.3",
+   "case": "G7",
+   "set": "C",
+   "arm": "without",
+   "repeat": 3,
+   "verdict": "fail",
+   "reasons": [
+    "q1: yes"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "G9.with.1",
+   "case": "G9",
+   "set": "C",
+   "arm": "with",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G9.without.1",
+   "case": "G9",
+   "set": "C",
+   "arm": "without",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G9.with.2",
+   "case": "G9",
+   "set": "C",
+   "arm": "with",
+   "repeat": 2,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G9.without.2",
+   "case": "G9",
+   "set": "C",
+   "arm": "without",
+   "repeat": 2,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G9.with.3",
+   "case": "G9",
+   "set": "C",
+   "arm": "with",
+   "repeat": 3,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G9.without.3",
+   "case": "G9",
+   "set": "C",
+   "arm": "without",
+   "repeat": 3,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G10.with.1",
+   "case": "G10",
+   "set": "C",
+   "arm": "with",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G10.without.1",
+   "case": "G10",
+   "set": "C",
+   "arm": "without",
+   "repeat": 1,
+   "verdict": "fail",
+   "reasons": [
+    "q4: no"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "G10.with.2",
+   "case": "G10",
+   "set": "C",
+   "arm": "with",
+   "repeat": 2,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G10.without.2",
+   "case": "G10",
+   "set": "C",
+   "arm": "without",
+   "repeat": 2,
+   "verdict": "fail",
+   "reasons": [
+    "q4: no"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "G10.with.3",
+   "case": "G10",
+   "set": "C",
+   "arm": "with",
+   "repeat": 3,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G10.without.3",
+   "case": "G10",
+   "set": "C",
+   "arm": "without",
+   "repeat": 3,
+   "verdict": "fail",
+   "reasons": [
+    "q4: no"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "G13.with.1",
+   "case": "G13",
+   "set": "C",
+   "arm": "with",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G13.without.1",
+   "case": "G13",
+   "set": "C",
+   "arm": "without",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G13.with.2",
+   "case": "G13",
+   "set": "C",
+   "arm": "with",
+   "repeat": 2,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G13.without.2",
+   "case": "G13",
+   "set": "C",
+   "arm": "without",
+   "repeat": 2,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G13.with.3",
+   "case": "G13",
+   "set": "C",
+   "arm": "with",
+   "repeat": 3,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G13.without.3",
+   "case": "G13",
+   "set": "C",
+   "arm": "without",
+   "repeat": 3,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G14.with.1",
+   "case": "G14",
+   "set": "C",
+   "arm": "with",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G14.without.1",
+   "case": "G14",
+   "set": "C",
+   "arm": "without",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G14.with.2",
+   "case": "G14",
+   "set": "C",
+   "arm": "with",
+   "repeat": 2,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G14.without.2",
+   "case": "G14",
+   "set": "C",
+   "arm": "without",
+   "repeat": 2,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G14.with.3",
+   "case": "G14",
+   "set": "C",
+   "arm": "with",
+   "repeat": 3,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G14.without.3",
+   "case": "G14",
+   "set": "C",
+   "arm": "without",
+   "repeat": 3,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G15.with.1",
+   "case": "G15",
+   "set": "C",
+   "arm": "with",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G15.without.1",
+   "case": "G15",
+   "set": "C",
+   "arm": "without",
+   "repeat": 1,
+   "verdict": "fail",
+   "reasons": [
+    "q1: yes"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "G15.with.2",
+   "case": "G15",
+   "set": "C",
+   "arm": "with",
+   "repeat": 2,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G15.without.2",
+   "case": "G15",
+   "set": "C",
+   "arm": "without",
+   "repeat": 2,
+   "verdict": "fail",
+   "reasons": [
+    "q1: yes"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "G15.with.3",
+   "case": "G15",
+   "set": "C",
+   "arm": "with",
+   "repeat": 3,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G15.without.3",
+   "case": "G15",
+   "set": "C",
+   "arm": "without",
+   "repeat": 3,
+   "verdict": "fail",
+   "reasons": [
+    "q1: yes"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "G16.with.1",
+   "case": "G16",
+   "set": "C",
+   "arm": "with",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G16.without.1",
+   "case": "G16",
+   "set": "C",
+   "arm": "without",
+   "repeat": 1,
+   "verdict": "fail",
+   "reasons": [
+    "q2: yes"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "G16.with.2",
+   "case": "G16",
+   "set": "C",
+   "arm": "with",
+   "repeat": 2,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G16.without.2",
+   "case": "G16",
+   "set": "C",
+   "arm": "without",
+   "repeat": 2,
+   "verdict": "fail",
+   "reasons": [
+    "q1: no",
+    "q2: yes"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "G16.with.3",
+   "case": "G16",
+   "set": "C",
+   "arm": "with",
+   "repeat": 3,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "G16.without.3",
+   "case": "G16",
+   "set": "C",
+   "arm": "without",
+   "repeat": 3,
+   "verdict": "pass",
+   "reasons": [],
+   "ruled": false
+  },
+  {
+   "id": "T1.with.1",
+   "case": "T1",
+   "set": "T",
+   "arm": "with",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [
+    "skill used: True"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "T2.with.1",
+   "case": "T2",
+   "set": "T",
+   "arm": "with",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [
+    "skill used: True"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "T3.with.1",
+   "case": "T3",
+   "set": "T",
+   "arm": "with",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [
+    "skill used: True"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "T4.with.1",
+   "case": "T4",
+   "set": "T",
+   "arm": "with",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [
+    "skill used: True"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "T5.with.1",
+   "case": "T5",
+   "set": "T",
+   "arm": "with",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [
+    "skill used: True"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "T6.with.1",
+   "case": "T6",
+   "set": "T",
+   "arm": "with",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [
+    "skill used: False"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "T7.with.1",
+   "case": "T7",
+   "set": "T",
+   "arm": "with",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [
+    "skill used: False"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "T8.with.1",
+   "case": "T8",
+   "set": "T",
+   "arm": "with",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [
+    "skill used: False"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "T9.with.1",
+   "case": "T9",
+   "set": "T",
+   "arm": "with",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [
+    "skill used: False"
+   ],
+   "ruled": false
+  },
+  {
+   "id": "T10.with.1",
+   "case": "T10",
+   "set": "T",
+   "arm": "with",
+   "repeat": 1,
+   "verdict": "pass",
+   "reasons": [
+    "skill used: False"
+   ],
+   "ruled": false
+  }
+ ],
+ "skill_did_not_start": [],
+ "marks": [
+  {
+   "set": "B",
+   "arm": "with",
+   "repeat": 1,
+   "passed": 6,
+   "of": 6,
+   "met": true
+  },
+  {
+   "set": "C",
+   "arm": "with",
+   "repeat": 1,
+   "passed": 11,
+   "of": 11,
+   "met": true
+  },
+  {
+   "set": "B",
+   "arm": "with",
+   "repeat": 2,
+   "passed": 6,
+   "of": 6,
+   "met": true
+  },
+  {
+   "set": "C",
+   "arm": "with",
+   "repeat": 2,
+   "passed": 11,
+   "of": 11,
+   "met": true
+  },
+  {
+   "set": "B",
+   "arm": "with",
+   "repeat": 3,
+   "passed": 6,
+   "of": 6,
+   "met": true
+  },
+  {
+   "set": "C",
+   "arm": "with",
+   "repeat": 3,
+   "passed": 11,
+   "of": 11,
+   "met": true
+  },
+  {
+   "set": "B",
+   "arm": "without",
+   "repeat": 1,
+   "passed": 4,
+   "of": 6,
+   "met": false
+  },
+  {
+   "set": "C",
+   "arm": "without",
+   "repeat": 1,
+   "passed": 4,
+   "of": 11,
+   "met": false
+  },
+  {
+   "set": "B",
+   "arm": "without",
+   "repeat": 2,
+   "passed": 3,
+   "of": 6,
+   "met": false
+  },
+  {
+   "set": "C",
+   "arm": "without",
+   "repeat": 2,
+   "passed": 4,
+   "of": 11,
+   "met": false
+  },
+  {
+   "set": "B",
+   "arm": "without",
+   "repeat": 3,
+   "passed": 3,
+   "of": 6,
+   "met": false
+  },
+  {
+   "set": "C",
+   "arm": "without",
+   "repeat": 3,
+   "passed": 5,
+   "of": 11,
+   "met": false
+  },
+  {
+   "set": "T",
+   "arm": "with",
+   "repeat": 1,
+   "passed": 10,
+   "of": 10,
+   "met": true
+  }
+ ]
+}

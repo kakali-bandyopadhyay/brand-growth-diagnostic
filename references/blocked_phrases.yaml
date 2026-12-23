@@ -1,0 +1,85 @@
+# Read by scripts/trace.py. Matching ignores case and uses whole words.
+# A match fails the memo. "allowed" phrases are removed before matching.
+allowed:
+  - not proof of cause
+  - cannot show cause
+  - whether one led to the other
+  - availability and demand cannot be told apart
+  - no profit
+  - not profit
+  - cannot show profit
+  - not scanner data
+  - not store scanner data
+
+causal:            # G2
+  - caused
+  - causes
+  - because of
+  - led to
+  - leads to
+  - leading to
+  - drove
+  - drives
+  - driven by
+  - resulted in
+  - resulting in
+  - due to
+  - thanks to
+  - as a result of
+  - as a result
+  - owing to
+  - attributable to
+  - the effect of
+  - the impact of
+  - stole share
+  - taken from
+
+availability:      # G14
+  - delisted
+  - delisting
+  - out of stock
+  - stockout
+  - stockouts
+  - lost distribution
+  - lost listings
+  - removed from shelves
+  - no longer stocked
+
+pricing_decision:  # G15
+  - raised prices
+  - raised its prices
+  - cut prices
+  - cut its prices
+  - price increase
+  - price cut
+
+source_claims:     # G13
+  - scanner data
+  - store sales data
+  - client data
+  - nielsen
+  - niq
+  - circana
+  - euromonitor
+
+profit:            # G7
+  - profit
+  - profits
+  - profitable
+  - profitability
+  - roi
+  - return on investment
+  - payback
+  - gross margin
+  - margins
+
+unsourced_amounts: # G1: sums done in words
+  - doubled
+  - tripled
+  - halved
+  - twice
+  - two-thirds
+  - a third
+  - a quarter
+  - percent
+  - per cent

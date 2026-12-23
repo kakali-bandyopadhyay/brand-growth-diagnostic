@@ -1,0 +1,14 @@
+# Copy to your input folder as brief.yaml
+category: COLD CEREAL
+focus_brand_owner: "584"          # keep the quotes: IDs are text
+period_1: weeks 2-26
+period_2: weeks 28-52
+data_source: Public household panel of frequent shoppers at one retailer, one year
+question: Why is this brand owner losing share, and what would winning households back be worth?
+
+# Needed only for sizing. Leave the block out to skip it.
+benchmark:
+  type: self_history              # self_history or peer
+  benchmark_id: "584"             # self_history: the focus brand itself; peer: another brand owner
+  rationale: The brand owner reached these households earlier in the same year, so the level is one it has already achieved.
+  gap_closure: [0.25, 0.50, 0.75]
