@@ -16,7 +16,7 @@ Four of the 11 guardrails were safe without the skill. [FINDINGS.md](FINDINGS.md
 
 ## An example answer
 
-From a memo on a cold cereal brand. Each number carries the ID of the metric it came from.
+From the [sample memo](sample/cold_cereal_584/memo.md) on a cold cereal brand, with its [Excel workbook](sample/cold_cereal_584/diagnostic.xlsx). The memo is the skill's first cold cereal run in round 2 of the tests, published unedited. Each number carries the ID of the metric it came from.
 
 > Share of category panel spend fell from 7.8% [M0131] to 6.5% [M0147], a change of -1.3 pts [M0171] (95% range -2.2 pts [M0176] to -0.4 pts [M0177]). The biggest contributor was lower household penetration, meaning a smaller share of panel households bought the brand.
 
@@ -107,10 +107,12 @@ To run them all, [rebuild the tables](DATA_AND_LICENCE.md#rebuild-the-tables) fo
 | Path | Contents |
 |---|---|
 | `SKILL.md`, `references/`, `assets/` | The skill: steps, rules, definitions and templates |
+| `sample/` | One full run: brief, memo, workbook, metrics and checker report |
 | `scripts/`, `src/bgd/` | The calculations, the checker and the workbook |
 | `evals/` | Test cases, made-up tables, runner, grader and published results |
 | `data/derived/`, `outputs/` | Aggregated tables and the metrics calculated from them |
 | `tests/` | Tests for the scripts and the eval code |
+| [BUILD_GUIDE.md](BUILD_GUIDE.md) | How it was built, step by step |
 | [CHANGELOG.md](CHANGELOG.md) | What the evals found and what changed |
 
 ## Limits

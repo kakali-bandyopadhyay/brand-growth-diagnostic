@@ -29,7 +29,7 @@ The [MIT licence](LICENSE) in this repository covers the code and the skill. It 
 | In the repository | Not in the repository |
 |---|---|
 | Totals by brand owner and period, and by brand owner and week (`data/derived/`) | The source files |
-| Metrics calculated from those totals (`outputs/`) | Any row for a single household or shopping trip |
+| Metrics calculated from those totals (`outputs/`, `sample/`) | Any row for a single household or shopping trip |
 | Made-up tables for testing (`evals/inputs/`), which describe no real brand | Household demographics, which are not used at all |
 
 **Small groups are hidden.** A figure based on fewer than 30 buying households is left blank. Other figures are blanked too where a hidden one could be worked out by subtraction. An audit runs before any table is written, and a scan of the repository runs in CI.

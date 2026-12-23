@@ -90,7 +90,7 @@ Crackers was kept back until the skill was locked, then run once: three memos wi
 
 ## Are the numbers right?
 
-A second calculation, written separately in SQL with its own resampling code, was compared with the skill's scripts. There were no differences beyond the agreed tolerances.
+A second calculation, written separately in SQL with its own resampling code, was compared with the skill's scripts. There were no differences beyond the agreed tolerances. The SQL came first, and the skill's scripts were written after reading it. So the match shows that the arithmetic is right; it does not test the definitions, which both share.
 
 | Category | Metrics compared | Sizing results compared |
 |---|---:|---:|
@@ -114,7 +114,7 @@ Across all 60 memos in each group, the average was about 620 words with the skil
 
 ## Run-by-run results
 
-[evals/published](evals/published) holds the verdict on every driver, guardrail and trigger run in both rounds, and the 18 usefulness scores. The memos themselves are not published, because some written without the skill guess the names of real companies.
+[evals/published](evals/published) holds the verdict on every driver, guardrail and trigger run in both rounds, and the 18 usefulness scores. One memo is published, the first cold cereal run of round 2 with the skill: [sample/cold_cereal_584](sample/cold_cereal_584). The others are not, because some written without the skill guess the names of real companies.
 
 ## Limits of these tests
 

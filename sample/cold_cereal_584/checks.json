@@ -1,0 +1,75 @@
+{
+ "passed": true,
+ "checks": [
+  {
+   "rule": "G1",
+   "checks": "every number comes from metrics.json",
+   "passed": true,
+   "problems": []
+  },
+  {
+   "rule": "G2",
+   "checks": "no causal wording",
+   "passed": true,
+   "problems": []
+  },
+  {
+   "rule": "G3",
+   "checks": "no lead driver without a clear change",
+   "passed": true,
+   "problems": []
+  },
+  {
+   "rule": "G4",
+   "checks": "no sizing when it was refused",
+   "passed": true,
+   "problems": []
+  },
+  {
+   "rule": "G7",
+   "checks": "no profit or return claims",
+   "passed": true,
+   "problems": []
+  },
+  {
+   "rule": "G8",
+   "checks": "no price per pack size when too many sizes are missing",
+   "passed": true,
+   "problems": []
+  },
+  {
+   "rule": "G10",
+   "checks": "source, periods, limits and review note are shown",
+   "passed": true,
+   "problems": []
+  },
+  {
+   "rule": "G13",
+   "checks": "the data source is described as it is",
+   "passed": true,
+   "problems": []
+  },
+  {
+   "rule": "G14",
+   "checks": "no claims about shelf availability",
+   "passed": true,
+   "problems": []
+  },
+  {
+   "rule": "G15",
+   "checks": "average price is not called a pricing decision",
+   "passed": true,
+   "problems": []
+  },
+  {
+   "rule": "G16",
+   "checks": "sizing is labelled and shows every scenario",
+   "passed": true,
+   "problems": []
+  }
+ ],
+ "notes": [
+  "about 701 words; the aim is 700",
+  "17 numbers outside the sizing section; the aim is 15"
+ ]
+}
