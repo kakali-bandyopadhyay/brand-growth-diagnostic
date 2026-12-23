@@ -4,6 +4,10 @@ A share-loss diagnostic for one brand in one category. It answers three question
 
 It splits the share change into households, trips, units per trip and price, names the driver by a fixed rule and sizes the opportunity. The output is a two-page memo and an Excel workbook, with every number traced to its source. If the data cannot support an answer, the memo says so.
 
+https://github.com/user-attachments/assets/1615f2d2-2bee-4a47-9f45-d23c2a5e8145
+
+**Open the outputs:** [Decision memo](sample/cold_cereal_584/memo.md) · [Excel model](sample/cold_cereal_584/diagnostic.xlsx) · [Case study](https://kakali-bandyopadhyay.github.io/case-studies/brand-growth-diagnostic.html)
+
 ## What it found
 
 On a public household panel, weeks 2-26 compared with weeks 28-52:
